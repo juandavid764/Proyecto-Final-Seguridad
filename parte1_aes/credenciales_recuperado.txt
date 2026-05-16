@@ -1,0 +1,6 @@
+Usuario: admin
+Contrasena: P@ssw0rd_Seguro_2025
+Servidor: bd.empresa.local
+Puerto: 5432
+API_KEY: sk-7f3a9b2c1d4e5f6a7b8c9d0e1f2a3b4c
+Notas: Estas son credenciales de prueba para el proyecto de criptografia.
